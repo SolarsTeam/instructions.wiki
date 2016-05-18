@@ -1,38 +1,28 @@
 
-# h1    
-\#
+# h1    \#
 
-## h2     
-\#\#
+## h2   \#\#
 
-### h3     
-\#\#\#
+### h3  \#\#\#
 
-[link](#)   
-\[link\]\(\#\)
+[link](#)  \[link\]\(\#\)
 
 image
 
-**bold**    
-\*\*bold\*\*
+**bold**   \*\*bold\*\*
 
-_italic_    
-\_italic\_
+_italic_   \_italic\_
 
-`code`     
-\`code\`
+`code`     \`code\`
 
-* unordered    
-\* unordered list
+* unordered    \* unordered list
 
-1. ordered 
-\1\. ordered
+1. ordered    1\. ordered
 
-> backquote
-\> backquote
+> backquote    \> backquote
 
 
-***
 \*\*\*
+***
 
 
